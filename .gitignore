@@ -1,0 +1,10 @@
+build/
+STM32CubeF4/
+*.o
+*.d
+*.lst
+*.elf
+*.bin
+*.hex
+*.map
+.claude/settings.local.json
